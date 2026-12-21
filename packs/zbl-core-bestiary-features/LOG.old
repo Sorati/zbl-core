@@ -1,20 +1,3 @@
-2026/12/16-15:29:58.072 930 Recovering log #172
-2026/12/16-15:29:58.078 930 Delete type=0 #172
-2026/12/16-15:29:58.078 930 Delete type=3 #170
-2026/12/16-17:08:16.676 480c Compacting 1@0 + 1@1 files
-2026/12/16-17:08:16.686 480c Generated table #175@0: 180 keys, 170603 bytes
-2026/12/16-17:08:16.686 480c Compacted 1@0 + 1@1 files => 170603 bytes
-2026/12/16-17:08:16.688 480c compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/16-17:08:16.688 480c Delete type=2 #169
-2026/12/16-17:08:16.689 480c Delete type=2 #171
-2026/12/16-18:57:22.949 480c Level-0 table #177: started
-2026/12/16-18:57:22.956 480c Level-0 table #177: 112045 bytes OK
-2026/12/16-18:57:22.959 480c Delete type=0 #174
-2026/12/16-18:57:22.959 480c Manual compaction at level-0 from '!folders!IRt0xM9LD1d3b5eU' @ 72057594037927935 : 1 .. '!items.effects!wxgs9zE7jCUOm8F9.h8Uny10TH4W4Mbsk' @ 0 : 0; will stop at '!items.effects!jbA1n8xzDJQ8YHyR.k8YbXXg9THaKFcvV' @ 2639 : 1
-2026/12/16-18:57:22.959 480c Compacting 1@0 + 1@1 files
-2026/12/16-18:57:22.967 480c Generated table #178@0: 192 keys, 183208 bytes
-2026/12/16-18:57:22.967 480c Compacted 1@0 + 1@1 files => 183208 bytes
-2026/12/16-18:57:22.969 480c compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/16-18:57:22.969 480c Delete type=2 #175
-2026/12/16-18:57:22.969 480c Delete type=2 #177
-2026/12/16-18:57:22.988 480c Manual compaction at level-0 from '!items.effects!jbA1n8xzDJQ8YHyR.k8YbXXg9THaKFcvV' @ 2639 : 1 .. '!items.effects!wxgs9zE7jCUOm8F9.h8Uny10TH4W4Mbsk' @ 0 : 0; will stop at (end)
+2026/12/17-18:32:19.613 23e8 Recovering log #183
+2026/12/17-18:32:19.618 23e8 Delete type=0 #183
+2026/12/17-18:32:19.618 23e8 Delete type=3 #181
