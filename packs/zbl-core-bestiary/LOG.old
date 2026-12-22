@@ -1,22 +1,11 @@
-2026/12/21-22:57:59.597 47e0 Recovering log #201
-2026/12/21-22:57:59.599 47e0 Level-0 table #204: started
-2026/12/21-22:57:59.609 47e0 Level-0 table #204: 541681 bytes OK
-2026/12/21-22:57:59.616 47e0 Delete type=0 #201
-2026/12/21-22:57:59.618 47e0 Delete type=3 #199
-2026/12/21-22:58:00.428 58ac Compacting 1@0 + 1@1 files
-2026/12/21-22:58:00.442 58ac Generated table #206@0: 361 keys, 520409 bytes
-2026/12/21-22:58:00.442 58ac Compacted 1@0 + 1@1 files => 520409 bytes
-2026/12/21-22:58:00.444 58ac compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/21-22:58:00.444 58ac Delete type=2 #202
-2026/12/21-22:58:00.450 58ac Delete type=2 #204
-2026/12/22-02:28:40.614 58ac Level-0 table #208: started
-2026/12/22-02:28:40.619 58ac Level-0 table #208: 153204 bytes OK
-2026/12/22-02:28:40.621 58ac Delete type=0 #205
-2026/12/22-02:28:40.646 58ac Manual compaction at level-0 from '!actors!038jnSmY4XvS5LLG' @ 72057594037927935 : 1 .. '!folders!tX899vb51MbjXhns' @ 0 : 0; will stop at '!actors.items!PGfEXzu1ibXPPcSq.vqpzJfWZt3QlGNMw' @ 3956 : 1
-2026/12/22-02:28:40.646 58ac Compacting 1@0 + 1@1 files
-2026/12/22-02:28:40.657 58ac Generated table #209@0: 366 keys, 525856 bytes
-2026/12/22-02:28:40.657 58ac Compacted 1@0 + 1@1 files => 525856 bytes
-2026/12/22-02:28:40.658 58ac compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/22-02:28:40.658 58ac Delete type=2 #206
-2026/12/22-02:28:40.660 58ac Delete type=2 #208
-2026/12/22-02:28:40.673 58ac Manual compaction at level-0 from '!actors.items!PGfEXzu1ibXPPcSq.vqpzJfWZt3QlGNMw' @ 3956 : 1 .. '!folders!tX899vb51MbjXhns' @ 0 : 0; will stop at (end)
+2026/12/22-18:27:08.998 4114 Recovering log #214
+2026/12/22-18:27:09.003 4114 Level-0 table #217: started
+2026/12/22-18:27:09.014 4114 Level-0 table #217: 569066 bytes OK
+2026/12/22-18:27:09.022 4114 Delete type=0 #214
+2026/12/22-18:27:09.024 4114 Delete type=3 #212
+2026/12/22-18:27:10.157 537c Compacting 1@0 + 1@1 files
+2026/12/22-18:27:10.180 537c Generated table #219@0: 380 keys, 545086 bytes
+2026/12/22-18:27:10.180 537c Compacted 1@0 + 1@1 files => 545086 bytes
+2026/12/22-18:27:10.182 537c compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/22-18:27:10.182 537c Delete type=2 #215
+2026/12/22-18:27:10.184 537c Delete type=2 #217
