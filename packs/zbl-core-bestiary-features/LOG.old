@@ -1,5 +1,5 @@
-2026/12/22-18:27:09.080 cb0 Recovering log #203
-2026/12/22-18:27:09.080 cb0 Level-0 table #205: started
-2026/12/22-18:27:09.086 cb0 Level-0 table #205: 21260 bytes OK
-2026/12/22-18:27:09.096 cb0 Delete type=0 #203
-2026/12/22-18:27:09.098 cb0 Delete type=3 #201
+2026/12/23-11:46:54.402 507c Recovering log #209
+2026/12/23-11:46:54.404 507c Level-0 table #212: started
+2026/12/23-11:46:54.422 507c Level-0 table #212: 227245 bytes OK
+2026/12/23-11:46:54.430 507c Delete type=0 #209
+2026/12/23-11:46:54.431 507c Delete type=3 #207
