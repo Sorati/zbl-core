@@ -1,5 +1,24 @@
-2026/12/25-03:12:33.696 6068 Recovering log #256
-2026/12/25-03:12:33.696 6068 Level-0 table #258: started
-2026/12/25-03:12:33.699 6068 Level-0 table #258: 6107 bytes OK
-2026/12/25-03:12:33.710 6068 Delete type=0 #256
-2026/12/25-03:12:33.711 6068 Delete type=3 #255
+2026/12/26-02:54:35.510 39b8 Recovering log #261
+2026/12/26-02:54:35.511 39b8 Level-0 table #263: started
+2026/12/26-02:54:35.515 39b8 Level-0 table #263: 38490 bytes OK
+2026/12/26-02:54:35.523 39b8 Delete type=0 #261
+2026/12/26-02:54:35.525 39b8 Delete type=3 #260
+2026/12/26-03:34:41.944 3808 Level-0 table #266: started
+2026/12/26-03:34:41.944 3808 Level-0 table #266: 0 bytes OK
+2026/12/26-03:34:41.946 3808 Delete type=0 #264
+2026/12/26-03:34:41.970 3808 Manual compaction at level-0 from '!folders!BY8akv0MyjvG79iu' @ 72057594037927935 : 1 .. '!items.effects!Du1JjHXFH3bhyhWj.HFEYPdc1Is72ZmWl' @ 0 : 0; will stop at '!items!qc3erb9bzRvM4Iyp' @ 51 : 1
+2026/12/26-03:34:41.970 3808 Compacting 2@0 + 0@1 files
+2026/12/26-03:34:41.973 3808 Generated table #267@0: 10 keys, 18903 bytes
+2026/12/26-03:34:41.973 3808 Compacted 2@0 + 0@1 files => 18903 bytes
+2026/12/26-03:34:41.975 3808 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/26-03:34:41.975 3808 Delete type=2 #258
+2026/12/26-03:34:41.976 3808 Delete type=2 #263
+2026/12/26-03:34:41.978 3808 Manual compaction at level-0 from '!items!qc3erb9bzRvM4Iyp' @ 51 : 1 .. '!items.effects!Du1JjHXFH3bhyhWj.HFEYPdc1Is72ZmWl' @ 0 : 0; will stop at (end)
+2026/12/26-03:34:41.978 3808 Manual compaction at level-1 from '!folders!BY8akv0MyjvG79iu' @ 72057594037927935 : 1 .. '!items.effects!Du1JjHXFH3bhyhWj.HFEYPdc1Is72ZmWl' @ 0 : 0; will stop at '!items.effects!Du1JjHXFH3bhyhWj.HFEYPdc1Is72ZmWl' @ 75 : 1
+2026/12/26-03:34:41.978 3808 Compacting 1@1 + 1@2 files
+2026/12/26-03:34:41.986 3808 Generated table #268@1: 32 keys, 44454 bytes
+2026/12/26-03:34:41.986 3808 Compacted 1@1 + 1@2 files => 44454 bytes
+2026/12/26-03:34:41.988 3808 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/26-03:34:41.988 3808 Delete type=2 #242
+2026/12/26-03:34:41.989 3808 Delete type=2 #267
+2026/12/26-03:34:42.019 3808 Manual compaction at level-1 from '!items.effects!Du1JjHXFH3bhyhWj.HFEYPdc1Is72ZmWl' @ 75 : 1 .. '!items.effects!Du1JjHXFH3bhyhWj.HFEYPdc1Is72ZmWl' @ 0 : 0; will stop at (end)

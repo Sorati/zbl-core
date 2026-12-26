@@ -1,13 +1,22 @@
-2026/12/25-03:12:33.761 6108 Recovering log #234
-2026/12/25-03:12:33.768 6108 Level-0 table #237: started
-2026/12/25-03:12:33.802 6108 Level-0 table #237: 1632650 bytes OK
-2026/12/25-03:12:33.813 6108 Delete type=2 #231
-2026/12/25-03:12:33.816 6108 Delete type=2 #233
-2026/12/25-03:12:33.817 6108 Delete type=0 #234
-2026/12/25-03:12:33.819 6108 Delete type=3 #232
-2026/12/25-03:12:34.698 589c Compacting 1@0 + 1@1 files
-2026/12/25-03:12:34.726 589c Generated table #239@0: 474 keys, 657192 bytes
-2026/12/25-03:12:34.726 589c Compacted 1@0 + 1@1 files => 657192 bytes
-2026/12/25-03:12:34.728 589c compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/25-03:12:34.728 589c Delete type=2 #235
-2026/12/25-03:12:34.730 589c Delete type=2 #237
+2026/12/26-02:54:35.612 39b8 Recovering log #241
+2026/12/26-02:54:35.616 39b8 Level-0 table #243: started
+2026/12/26-02:54:35.631 39b8 Level-0 table #243: 623730 bytes OK
+2026/12/26-02:54:35.641 39b8 Delete type=0 #241
+2026/12/26-02:54:35.643 39b8 Delete type=3 #240
+2026/12/26-02:54:36.863 3808 Compacting 1@0 + 1@1 files
+2026/12/26-02:54:36.884 3808 Generated table #245@0: 510 keys, 703154 bytes
+2026/12/26-02:54:36.884 3808 Compacted 1@0 + 1@1 files => 703154 bytes
+2026/12/26-02:54:36.886 3808 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/26-03:34:41.801 3808 Level-0 table #247: started
+2026/12/26-03:34:41.812 3808 Level-0 table #247: 363918 bytes OK
+2026/12/26-03:34:41.815 3808 Delete type=2 #239
+2026/12/26-03:34:41.817 3808 Delete type=2 #243
+2026/12/26-03:34:41.819 3808 Delete type=0 #244
+2026/12/26-03:34:41.820 3808 Manual compaction at level-0 from '!actors!038jnSmY4XvS5LLG' @ 72057594037927935 : 1 .. '!folders!tX899vb51MbjXhns' @ 0 : 0; will stop at '!actors!SPQ1rtK2zyz4tidb' @ 5708 : 1
+2026/12/26-03:34:41.820 3808 Compacting 1@0 + 1@1 files
+2026/12/26-03:34:41.842 3808 Generated table #248@0: 510 keys, 705577 bytes
+2026/12/26-03:34:41.842 3808 Compacted 1@0 + 1@1 files => 705577 bytes
+2026/12/26-03:34:41.843 3808 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/26-03:34:41.843 3808 Delete type=2 #245
+2026/12/26-03:34:41.845 3808 Delete type=2 #247
+2026/12/26-03:34:41.852 3808 Manual compaction at level-0 from '!actors!SPQ1rtK2zyz4tidb' @ 5708 : 1 .. '!folders!tX899vb51MbjXhns' @ 0 : 0; will stop at (end)
